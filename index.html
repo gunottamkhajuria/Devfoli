@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>FrameTrail</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <h1>FrameTrail</h1>
+        <p class="tagline">Discover public-domain photography and visual stories by topic.</p>
+      </div>
+
+      <form id="search-form" class="search-form">
+        <label for="search-input" class="sr-only">Search for images</label>
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Try mountains, architecture, monsoon..."
+          autocomplete="off"
+        />
+        <button id="search-btn" type="submit">Search</button>
+      </form>
+
+      <div class="chips-row" aria-label="Suggested topics">
+        <button type="button" class="chip">Nature</button>
+        <button type="button" class="chip">Cities</button>
+        <button type="button" class="chip">Animals</button>
+        <button type="button" class="chip">Art</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <p id="status" class="status-line" aria-live="polite"></p>
+    <p id="empty-state" class="empty-state">Search a topic above to see results.</p>
+    <section id="results" class="results-grid"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
